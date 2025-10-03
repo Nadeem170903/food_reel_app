@@ -106,7 +106,7 @@ async function foodPartnerRegister(req,res) {
         message:"user signup successfully",
         usre:{
             userId: user._id,
-            fulName:user.fulName,
+            fulName:user.fullName,
             email:user.email
         }
     })
